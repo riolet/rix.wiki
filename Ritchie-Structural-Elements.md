@@ -1,0 +1,64 @@
+#Declarations
+Types are inferred automatically
+```
+myInt = 4
+myFloat = 2.6
+myString = 3 + "hello"
+myBoolean = 4 < 10
+myTernary = myInt <> 16
+```
+
+#Conditionals
+Indentation identifies the code blocks
+```
+((n > 5) && (n < 10)) if
+  doStuff
+  doOtherStuff
+? elif n == 10
+  doStuff
+? else
+  doBackupStuff
+```
+
+#Functions
+The `:` token means regular function.
+The `:=` token means assignment function (for use in declaring variables)
+
+Template:
+```
+<return type> : <name> [paramType1 paramName1, ...]
+  <statements>
+  -> <return value>
+```
+Indentation identifies the code blocks.
+Actual code:
+```
+Integer : sum Integer n1, Integer n2
+  sum = n1 + n2
+  -> sum
+
+: voidReturn String msg
+  print msg
+
+Integer: One
+  -> 1
+```
+
+#Loops
+```
+n for 1, 4
+  print n
+
+(n > 5) while
+  print n
+  n = n - 1
+```
+#Classes
+Template:
+```
+<classname> :: <parentname>
+  <member> = <memberType>
+
+  <function declarations>
+
+```
