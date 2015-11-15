@@ -14,6 +14,9 @@
 * while loops
 * augmented assignment operators (+= -= *= /=)
 * Strings
+* classes
+* class inheritance
+* CodeBlocks as first-class objects
 
 ##Untested
 * RSL function exponent
@@ -24,4 +27,4 @@
 * boolean logic operators && ||
 
 ##Wishlist
-*functions as parameters of functions
+* Functions as first-class objects
