@@ -19,6 +19,7 @@
 * classes
 * class inheritance
 * CodeBlocks as first-class objects
+* Unary negative operator
 
 ##Untested
 * exponent operator `^^`
