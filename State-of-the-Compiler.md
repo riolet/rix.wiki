@@ -10,11 +10,13 @@
 * math expressions (without precedence) `+`, `-`, `*`, `/`
 * chain assignment (with new variables) `(a = (b = 4))`
 * //single line comments
+* exponent operator `^^`
+* RSL function exponent
+* augmented assignment operators (`+=`, `-=`, `*=`, `/=`)
 
 ##Not Working yet
 * for loops
 * while loops
-* augmented assignment operators (`+=`, `-=`, `*=`, `/=`)
 * Strings
 * classes
 * class inheritance
@@ -22,8 +24,6 @@
 * Unary negative operator
 
 ##Untested
-* exponent operator `^^`
-* RSL function exponent
 * if statements
 * elif statements
 * else statements
