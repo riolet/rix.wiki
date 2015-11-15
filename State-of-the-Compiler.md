@@ -1,6 +1,7 @@
 ##Working
 * Integers
 * Floats
+* Type inference
 * functions (none, one, two+ parameters)
 * functions (void return)
 * function invocation
@@ -8,6 +9,7 @@
 * Int/Float assignment/declaration
 * math expressions (without precedence) `+`, `-`, `*`, `/`
 * chain assignment (with new variables) `(a = (b = 4))`
+* //single line comments
 
 ##Not Working yet
 * for loops
