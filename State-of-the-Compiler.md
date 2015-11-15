@@ -28,6 +28,7 @@
 * else statements
 * comparators `<`, `>`, `<=`, `>=`, `==`, `<>`, `!=`
 * boolean logic operators `&&`, `||`
+* Assignment functions
 
 ##Wishlist
 * Math operator precedence
