@@ -6,7 +6,7 @@
 * function invocation
 * RSL functions print, echo
 * Int/Float assignment/declaration
-* math expressions (without precedence)
+* math expressions (without precedence) `+`, `-`, `*`, `/`
 * chain assignment (with new variables) `(a = (b = 4))`
 
 ##Not Working yet
@@ -19,6 +19,7 @@
 * CodeBlocks as first-class objects
 
 ##Untested
+* exponent operator `^^`
 * RSL function exponent
 * if statements
 * elif statements
@@ -27,4 +28,5 @@
 * boolean logic operators `&&`, `||`
 
 ##Wishlist
+* Math operator precedence
 * Functions as first-class objects
