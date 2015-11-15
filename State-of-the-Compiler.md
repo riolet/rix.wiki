@@ -7,12 +7,12 @@
 * RSL functions print, echo
 * Int/Float assignment/declaration
 * math expressions (without precedence)
-* chain assignment (with new variables) (a = (b = 4))
+* chain assignment (with new variables) `(a = (b = 4))`
 
 ##Not Working yet
 * for loops
 * while loops
-* augmented assignment operators (+= -= *= /=)
+* augmented assignment operators (`+=`, `-=`, `*=`, `/=`)
 * Strings
 * classes
 * class inheritance
@@ -23,8 +23,8 @@
 * if statements
 * elif statements
 * else statements
-* comparators <, >, <=, >=, ==, <>, !=
-* boolean logic operators && ||
+* comparators `<`, `>`, `<=`, `>=`, `==`, `<>`, `!=`
+* boolean logic operators `&&`, `||`
 
 ##Wishlist
 * Functions as first-class objects
