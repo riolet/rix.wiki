@@ -22,13 +22,14 @@
 * comparators `<`, `>`, `<=`, `>=`, `==`, `<>`, `!=`
 * boolean logic operators `&&`, `||`
 * Assignment functions
+* line numbers on errors (other than segmentation faults)
 
 ##Not Working yet
 * classes
 * class inheritance
 * CodeBlocks as first-class objects
 * Unary negative operator
-* ? operator (partly working)
+* ? operator (mostly working)
 
 ##Untested
 
