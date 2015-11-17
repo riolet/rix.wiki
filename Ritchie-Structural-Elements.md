@@ -11,7 +11,7 @@ myTernary = myInt <> 16
 #Conditionals
 Indentation identifies the code blocks
 ```
-((n > 5) && (n < 10)) if
+n > 5 && n < 10 if
   doStuff
   doOtherStuff
 ? elif n == 10
@@ -49,7 +49,7 @@ Integer: One
 n for 1, 4
   print n
 
-(n > 5) while
+n > 5 while
   print n
   n = n - 1
 ```
