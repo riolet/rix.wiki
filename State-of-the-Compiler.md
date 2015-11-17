@@ -30,6 +30,7 @@
 * CodeBlocks as first-class objects
 * Unary negative operator
 * ? operator (mostly working)
+* Ternary operator (<>) on input other than integers
 
 ##Untested
 
