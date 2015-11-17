@@ -13,23 +13,24 @@
 * exponent operator `^^`
 * RSL function exponent
 * augmented assignment operators (`+=`, `-=`, `*=`, `/=`)
-
-##Not Working yet
 * for loops
 * while loops
 * Strings
-* classes
-* class inheritance
-* CodeBlocks as first-class objects
-* Unary negative operator
-
-##Untested
 * if statements
 * elif statements
 * else statements
 * comparators `<`, `>`, `<=`, `>=`, `==`, `<>`, `!=`
 * boolean logic operators `&&`, `||`
 * Assignment functions
+
+##Not Working yet
+* classes
+* class inheritance
+* CodeBlocks as first-class objects
+* Unary negative operator
+* ? operator (partly working)
+
+##Untested
 
 ##Wishlist
 * Math operator precedence
