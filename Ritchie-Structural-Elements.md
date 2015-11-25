@@ -62,3 +62,7 @@ Template:
   <function declarations>
 
 ```
+#File Imports
+...
+`import "file.rit"`
+_Appends data from "file.rit" to the top of the importing file. Will recursively add all of the imports inside the imported file as well._
