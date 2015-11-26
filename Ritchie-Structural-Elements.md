@@ -102,7 +102,7 @@ and call the function from C.
 
 Character '#' allows you to import C code. The import is terminated by the same character.
 ```
-print i + k         //prints 7
+print add i , k         //prints 7
 
 #                   
 i = 6;
