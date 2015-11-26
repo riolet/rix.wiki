@@ -60,8 +60,27 @@ Template:
   <member> = <memberType>
 
   <function declarations>
-
 ```
+for example:
+```
+Rectangle :: BaseType
+    width = Integer
+    height = Integer
+
+    ::: Integer width, Integer height
+        $.width = width
+        $.height = height
+
+    Integer : perimeter
+        -> 2 * (width + height)
+    Integer : area Integer w, Integer h
+        -> w*h
+
+myRect = Rectangle 3, 5
+print "myRect perimeter is " + myRect.perimeter
+print "a 3x9 rect has area " + Rectangle.area 3, 9
+```
+
 #File Imports
 ```
 import "file.rit"
