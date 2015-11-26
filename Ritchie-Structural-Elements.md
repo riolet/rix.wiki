@@ -92,8 +92,9 @@ Will recursively add all of the imports inside the imported file as well.
 
 #Adding C code
 ```
-Integer : add Integer first, Integer second //creating an add function
+Integer : add Integer first, Integer second
     -> first + second
+
 i = 5                 //Integer i
 k = 2                 //Integer k
 ```
@@ -106,9 +107,10 @@ print add i , k         //prints 7
 
 #                   
 i = 6;
-printf("%d \n", add_$_Integer_$_Integer( i , k ) ); //prints 8
+printf("%d \n", add_$_Integer_$_Integer( i , k ) );  //prints 8
 #                   
 
 print add i , k     //prints 8 as well since 'i' was changed at the source
 ```
-
+For more info on how functions can be accessed using inserted C code check out
+[Compiled Ritchie Naming](https://github.com/riolet/ritchie/wiki/Compiled-Ritchie-Names)
