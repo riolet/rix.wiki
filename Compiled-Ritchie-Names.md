@@ -21,16 +21,24 @@ Float : myFuncWithParams Integer n
 ? else
   print "2 is greater"
 ```
-The following symbols are created in C:
+The following symbols are created in the resultant header file:
+```
+in the header file:
+
+union _$_Last
+Integer myFunc() 
+struct _$_MyClassA
+Integer MyClassA_$_myFunc(MyClassA * self)
+MyClassA * MyClassA_$_MyClassA()
+struct _$_MyClassB
+Integer MyClassB_$_myFunc(MyClassB * self)
+MyClassB * MyClassB_$_MyClassB()
+Float myFuncWithParams_$_Float_$_String_$_Boolean(Float f, String s, Boolean b)
+Float myFuncWithParams_$_Integer(Integer n)
+```
+and in the main() source file:
 ```
 Integer myInt;
 String myString;
-struct _$_MyClassA;
-struct _$_MyClassB;
-Integer MyClassA_$_myFunc();
-Integer MyClassB_$_myFunc();
-Integer Undefined_$_myFunc();
-Float myFuncWithParams_$_Float_$_String_$_Boolean(Float f, String s, Boolean b);
-Float myFuncWithParams_$_Integer(Integer n);
-_$_Last _$_prev; //union for the ? of the else statement
+_$_Last _$_prev;
 ```
