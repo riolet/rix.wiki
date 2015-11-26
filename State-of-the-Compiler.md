@@ -1,4 +1,36 @@
-##Working
+#Pre 1.0
+There are many tasks remaining for the Ritchie language before it reaches 1.0 status.
+###Critical tasks still to do:
+####Codeblocks
+Code blocks are meant to be chunks of code that can be called on an moved around as needed.  They should be able to access the variables local to their definition when invoked, but the exact rules surrounding that have not yet been clearly defined.  
+
+Motivation is to fulfill the Subject-Verb-Object paradigm in the case of if-elif-else statements, loops, and other constructs. 
+
+Additional use cases would be as anonymous functions.  For example the codeblock could be a parameter for a sort function.
+
+The main current idea around implementation in C is to implement code blocks as functions that take (as parameters) pointers to all the variables they access inside. This approach is complex because the function that takes a CodeBlock as a parameter would need to be overloaded (duplicated) with all CodeBlock input signatures known.
+i.e. 
+```
+n = 1
+m = 1
+n>m if
+  n++
+n<m if
+  m++
+n==m if
+  n--
+  m--
+```
+would produce:
+```
+Boolean_if_CodeBlock1(Boolean b, void (*)(Integer* n)) { ... }
+Boolean_if_CodeBlock2(Boolean b, void (*)(Integer* m)) { ... }
+Boolean_if_CodeBlock3(Boolean b, void (*)(Integer* n, Integer* m)) { ... }
+```
+This is not ideal.
+
+
+##Part that are fully working
 * Integers
 * Floats
 * Type inference
