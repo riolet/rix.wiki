@@ -94,7 +94,16 @@ Will recursively add all of the imports inside the imported file as well.
 ```
 Integer : add Integer first, Integer second //creating an add function
     -> first + second
-i = 5
-k = 2
+i = 5 //Integer i
+k = 2 //Integer k
 ```
-`int p = 5;`
+Now we will mess with the variables behind the scenes
+and call the function from C code.
+
+```
+# //this begins C code insert operation
+i = 6;
+printf("%d \n", add_$_Integer_$_Integer( i , k ) );
+# // close C code import
+```
+
