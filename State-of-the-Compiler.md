@@ -44,6 +44,12 @@ It is recognized that this is a problem, however it was decided to focus on func
 #### C imports
 Ritchie doesn't allow for including C headers right now.
 
+#### Ritchie Standard Library
+The Ritchie Standard Library is currently in a file called rsl.h, and must be rewritten in Ritchie.
+
+Many additional library features should be added to it including, for example, collections.
+
+
 ###Supplementary tasks still to do:
 * Unary negative operator (-)
 * Boolean negation operator (!)
