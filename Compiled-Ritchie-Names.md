@@ -16,7 +16,7 @@ Float : myFuncWithParams Float f, String s, Boolean b
   -> 1.5
 Float : myFuncWithParams Integer n
   -> 1.5
-if 1 > 2
+1 > 2 if
   print "1 is greater"
 ? else
   print "2 is greater"
