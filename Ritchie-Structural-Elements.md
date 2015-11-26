@@ -114,3 +114,5 @@ print add i , k     //prints 8 as well since 'i' was changed at the source
 ```
 For more info on how functions can be accessed using inserted C code check out
 [Compiled Ritchie Naming](https://github.com/riolet/ritchie/wiki/Compiled-Ritchie-Names)
+Also remember that if you want to insert the C code into a function or a class (which is dangerous)
+make sure to put the '#' characters to the same indentation level as where the code should be placed.
