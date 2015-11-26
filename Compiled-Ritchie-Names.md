@@ -23,8 +23,6 @@ Float : myFuncWithParams Integer n
 ```
 The following symbols are created in the resultant header file:
 ```
-in the header file:
-
 union _$_Last
 Integer myFunc() 
 struct _$_MyClassA
