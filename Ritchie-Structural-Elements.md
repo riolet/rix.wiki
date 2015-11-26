@@ -59,7 +59,9 @@ Template:
 <classname> :: <parentname>
   <member> = <memberType>
 
-  <function declarations>
+  ::: <parameters>  //constructor
+
+  <type> : <name> <parameters //method (identical for static method)
 ```
 for example:
 ```
