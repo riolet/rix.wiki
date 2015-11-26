@@ -61,7 +61,7 @@ Template:
 
   ::: <parameters>  //constructor
 
-  <type> : <name> <parameters //method (identical for static method)
+  <type> : <name> <parameters> //method (identical for static method)
 ```
 for example:
 ```
