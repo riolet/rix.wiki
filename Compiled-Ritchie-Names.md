@@ -30,7 +30,7 @@ struct MyClassA_$_MyClassB;
 Integer MyClassA_$_myFunc();
 Integer MyClassB_$_myFunc();
 Integer Undefined_$_myFunc();
-Float myFuncWithParams_Float_String_Boolean(Float f, String s, Boolean b);
-Float myFuncWithParams_Integer(Integer n);
+Float myFuncWithParams_$_Float_$_String_$_Boolean(Float f, String s, Boolean b);
+Float myFuncWithParams_$_Integer(Integer n);
 _$_Last _$_prev; //union for the ? of the else statement
 ```
