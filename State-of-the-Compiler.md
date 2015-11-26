@@ -41,13 +41,15 @@ The Ritchie compiler allocates a lot of memory over the course of compiling a ri
 
 It is recognized that this is a problem, however it was decided to focus on functionality over efficiency in our initial implementation of the compiler.
 
-
+#### C imports
+Ritchie doesn't allow for including C headers right now.
 
 ###Supplementary tasks still to do:
 * Unary negative operator (-)
 * Boolean negation operator (!)
 * Bitwise operators (^ & | << >>)
 * Math operator precedence
+
 
 ###Wishlist tasks to complete
 * Functions usable as invocable variables in Ritchie
