@@ -101,9 +101,12 @@ Now we will mess with the variables behind the scenes
 and call the function from C code.
 
 ```
+print i + k //prints 7
 # //this begins C code insert operation
 i = 6;
-printf("%d \n", add_$_Integer_$_Integer( i , k ) );
+printf("%d \n", add_$_Integer_$_Integer( i , k ) ); //prints 8
 # // close C code import
+
+print add i , k //prints 8 as well since i was changed at source
 ```
 
