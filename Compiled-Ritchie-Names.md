@@ -25,8 +25,8 @@ The following symbols are created in C:
 ```
 Integer myInt;
 String myString;
-struct BaseType_$_MyClassA;
-struct MyClassA_$_MyClassB;
+struct _$_MyClassA;
+struct _$_MyClassB;
 Integer MyClassA_$_myFunc();
 Integer MyClassB_$_myFunc();
 Integer Undefined_$_myFunc();
