@@ -98,15 +98,16 @@ i = 5                 //Integer i
 k = 2                 //Integer k
 ```
 Now we will mess with the variables behind the scenes
-and call the function from C code.
+and call the function from C.
 
+Character '#' allows you to import C code. The import is terminated by the same character.
 ```
 print i + k         //prints 7
-#                   //this begins C code insert operation
+#                   
 i = 6;
 printf("%d \n", add_$_Integer_$_Integer( i , k ) ); //prints 8
-#                   // close C code import
+#                   
 
-print add i , k     //prints 8 as well since i was changed at the source
+print add i , k     //prints 8 as well since 'i' was changed at the source
 ```
 
