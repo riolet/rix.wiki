@@ -36,6 +36,16 @@ The intended implementation is Subject-Verb-Object as "<Boolean> if <CodeBlock>"
 
 The issue right now is that when `elif` and `else` are used in conjunction with an if, they do not actually chain together nor guarantee a single block would run.  The current implementation will independently evaluate every conditional, which can easily produce incorrect results.
 
+###Supplementary tasks still to do:
+* Unary negative operator (-)
+* Boolean negation operator (!)
+* Bitwise operators (^ & | << >>)
+* Math operator precedence
+
+###Wishlist tasks to complete
+* Functions usable as invocable variables in Ritchie
+* CodeBlock usable as invocable variables in Ritchie
+
 ##Part that are fully working
 * Integers
 * Floats
@@ -64,13 +74,3 @@ The issue right now is that when `elif` and `else` are used in conjunction with 
 * classes
 * class inheritance
 * ? operator (to reference previous statement result)
-
-##Not Working yet
-* CodeBlocks as first-class objects
-* Unary negative operator
-* Ternary operator (<>) on input other than integers
-* For loop for non-integers (loop over char array?)
-
-##Wishlist
-* Math operator precedence
-* Functions as first-class objects
