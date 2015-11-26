@@ -92,21 +92,21 @@ Will recursively add all of the imports inside the imported file as well.
 
 #Adding C code
 ```
-Integer : add Integer first, Integer second //creating an add function
+Integer : add Integer first, Integer second         //creating an add function
     -> first + second
-i = 5 //Integer i
-k = 2 //Integer k
+i = 5                                               //Integer i
+k = 2                                               //Integer k
 ```
 Now we will mess with the variables behind the scenes
 and call the function from C code.
 
 ```
-print i + k //prints 7
-# //this begins C code insert operation
+print i + k                                         //prints 7
+#                                                   //this begins C code insert operation
 i = 6;
 printf("%d \n", add_$_Integer_$_Integer( i , k ) ); //prints 8
-# // close C code import
+#                                                   // close C code import
 
-print add i , k //prints 8 as well since i was changed at source
+print add i , k                                     //prints 8 as well since i was changed at the source
 ```
 
