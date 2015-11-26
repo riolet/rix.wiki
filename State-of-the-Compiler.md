@@ -36,6 +36,13 @@ The intended implementation is Subject-Verb-Object as "<Boolean> if <CodeBlock>"
 
 The issue right now is that when `elif` and `else` are used in conjunction with an if, they do not actually chain together nor guarantee a single block would run.  The current implementation will independently evaluate every conditional, which can easily produce incorrect results.
 
+####Memory Allocation
+The Ritchie compiler allocates a lot of memory over the course of compiling a rit file. Every Object* used in the parser is dynamically allocated and never freed. 
+
+It is recognized that this is a problem, however it was decided to focus on functionality over efficiency in our initial implementation of the compiler.
+
+
+
 ###Supplementary tasks still to do:
 * Unary negative operator (-)
 * Boolean negation operator (!)
