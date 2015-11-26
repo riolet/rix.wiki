@@ -23,16 +23,15 @@
 * boolean logic operators `&&`, `||`
 * Assignment functions
 * line numbers on errors (other than segmentation faults)
-
-##Not Working yet
 * classes
 * class inheritance
+* ? operator (to reference previous statement result)
+
+##Not Working yet
 * CodeBlocks as first-class objects
 * Unary negative operator
-* ? operator (mostly working)
 * Ternary operator (<>) on input other than integers
-
-##Untested
+* For loop for non-integers (loop over char array?)
 
 ##Wishlist
 * Math operator precedence
