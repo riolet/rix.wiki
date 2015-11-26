@@ -22,7 +22,6 @@ n > 5 && n < 10 if
 
 #Functions
 The `:` token means regular function.
-The `:=` token means assignment function (for use in declaring variables)
 
 Template:
 ```
