@@ -89,3 +89,11 @@ import "file.rit"
 ```
 Appends data from "file.rit" to the top of the importing file. 
 Will recursively add all of the imports inside the imported file as well.
+
+#Adding C code
+```
+`Integer : add Integer first, Integer second //creating an add function`
+    `-> first + second`
+`i = 5`
+`k = 2`
+
