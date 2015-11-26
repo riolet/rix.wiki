@@ -96,4 +96,5 @@ Integer : add Integer first, Integer second //creating an add function
     -> first + second
 i = 5
 k = 2
-
+```
+`int p = 5;`
