@@ -30,31 +30,30 @@ Boolean_if_CodeBlock3(Boolean b, void (*)(Integer* n, Integer* m)) { ... }
 This is not ideal.
 
 ####Conditionals
-Conditional statements have been started and will work in simple primitive situations.
+Conditional statements have been started and will work in simple primitive situations.  The intended implementation is Subject-Verb-Object as "\<Boolean\> if \<CodeBlock\>". The [full intended outcome](https://github.com/riolet/ritchie/wiki/Conditionals).
 
-The intended implementation is Subject-Verb-Object as "\<Boolean\> if \<CodeBlock\>". The [full intended outcome](https://github.com/riolet/ritchie/wiki/Conditionals).
+The issue right now is that when `elif` and `else` are used in conjunction with an `if`, they do not actually chain together nor guarantee a single block would run.  The current implementation will independently evaluate every conditional, which can easily produce incorrect results.
 
-The issue right now is that when `elif` and `else` are used in conjunction with an if, they do not actually chain together nor guarantee a single block would run.  The current implementation will independently evaluate every conditional, which can easily produce incorrect results.
+####Collections and Generics
+Ritchie's standard dialect needs collections in order to be useful, and the way to do collections properly requires generics.  There is currently no direction on the implementation of generics nor any example code that would work when generics are implemented. 
+
+####Super/Base/Parent
+When invoking the constructor of a child class, one commonly invokes the constructor of it's parent class. Sometimes it's useful when overriding a function to call the base implementation and run your code after it.  Currently there is no way to call parent class functions in Ritchie.
 
 ####Memory Allocation
 The Ritchie compiler allocates a lot of memory over the course of compiling a rit file. Every Object* used in the parser is dynamically allocated and never freed. 
 
 It is recognized that this is a problem, however it was decided to focus on functionality over efficiency in our initial implementation of the compiler.
 
-#### C imports
-Ritchie doesn't allow for including C headers right now.
-
-#### Ritchie Standard Library
-The Ritchie Standard Library is currently in a file called rsl.h, and must be rewritten in Ritchie.
-
-Many additional library features should be added to it including, for example, collections.
-
-
 ###Supplementary tasks still to do:
+* null operator (~)  as in myObject = ~. (myObject == 0 works, myObject = 0 doesn't work)
+* Assignment function definition (:=) will allow the subject of the function have it's type inferred.
 * Unary negative operator (-)
 * Boolean negation operator (!)
 * Bitwise operators (^ & | << >>)
 * Math operator precedence
+* allow importing C functions
+* implement the Ritchie Standard Library in Ritchie itself
 
 
 ###Wishlist tasks to complete
