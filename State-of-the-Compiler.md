@@ -64,12 +64,13 @@ It is recognized that this is a problem, however it was decided to focus on func
 * Integers
 * Floats
 * Type inference
-* functions (none, one, two+ parameters)
+* functions (none, one, two+ parameters) `:`
+* return statements `->`
 * functions (void return)
 * function invocation
-* RSL functions print, echo
+* RSL functions print and echo
 * Int/Float assignment/declaration
-* math expressions (without precedence) `+`, `-`, `*`, `/`
+* math expressions (without precedence) `+`, `-`, `*`, `/`, `%`
 * chain assignment (with new variables) `(a = (b = 4))`
 * //single line comments
 * exponent operator `^^`
@@ -77,16 +78,16 @@ It is recognized that this is a problem, however it was decided to focus on func
 * augmented assignment operators (`+=`, `-=`, `*=`, `/=`)
 * for loops
 * while loops
-* Strings
+* Strings, String concatenation functions
 * if statements
 * elif statements
 * else statements
 * comparators `<`, `>`, `<=`, `>=`, `==`, `<>`, `!=`
 * boolean logic operators `&&`, `||`
-* Assignment functions
-* line numbers on errors (other than segmentation faults)
-* classes
-* class inheritance
+* Approximate line numbers on errors (other than segmentation faults)
+* Class definition, members and methods
+* Class constructors, class method invocation
+* Class inheritance
 * ? operator (to reference previous statement result)
 * Ritchie imports statements to include other files
 * # C code insertion #
