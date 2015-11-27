@@ -32,7 +32,7 @@ This is not ideal.
 ####Conditionals
 Conditional statements have been started and will work in simple primitive situations.
 
-The intended implementation is Subject-Verb-Object as "\<Boolean\> if \<CodeBlock\>". The full intended working outcome is described here.
+The intended implementation is Subject-Verb-Object as "\<Boolean\> if \<CodeBlock\>". The [full intended outcome](https://github.com/riolet/ritchie/wiki/Conditionals).
 
 The issue right now is that when `elif` and `else` are used in conjunction with an if, they do not actually chain together nor guarantee a single block would run.  The current implementation will independently evaluate every conditional, which can easily produce incorrect results.
 
