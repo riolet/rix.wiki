@@ -40,8 +40,11 @@ Ritchie's standard dialect needs collections in order to be useful, and the way 
 ####Super/Base/Parent
 When invoking the constructor of a child class, one commonly invokes the constructor of it's parent class. Sometimes it's useful when overriding a function to call the base implementation and run your code after it.  Currently there is no way to call parent class functions in Ritchie.
 
+####Polymorphism
+Given a `Rectangle` class and a child class `Square`, a function that takes a `Rectangle` as an argument should be invocable with a `Square` as an argument.  This does not work right now in Ritchie.
+
 ####Memory Allocation
-The Ritchie compiler allocates a lot of memory over the course of compiling a rit file. Every Object* used in the parser is dynamically allocated and never freed. 
+The Ritchie compiler allocates a lot of memory over the course of compiling a rit file. Every Object* used in the parser is dynamically allocated and never freed. There is a cleanup function for properly freeing an Object* in ObjectTree.c, however it was not tested or used.
 
 It is recognized that this is a problem, however it was decided to focus on functionality over efficiency in our initial implementation of the compiler.
 
