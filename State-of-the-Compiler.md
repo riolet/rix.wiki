@@ -61,7 +61,7 @@ Many additional library features should be added to it including, for example, c
 * Functions usable as invocable variables in Ritchie
 * CodeBlock usable as invocable variables in Ritchie
 
-##Part that are fully working
+##Fully working features
 * Integers
 * Floats
 * Type inference
