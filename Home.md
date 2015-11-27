@@ -1,4 +1,3 @@
-* Metalanguage, thus allowing for dialects to be created easily.
-* Allows to add C code to make low level tasks a breeze.
-* Speed that is comparable to C. Way faster than Python.
-* 
+The Ritchie language is a single concept language that is based on the SVO (Subject Verb Object) format. Ritchie can also be considered a metalanguage since implementing dialects or completely new languages using Ritchie can be done rather easily by overloading either the compiler, operators or both at the same time.
+
+Since it compiles to C, it has fast computation times and allows C code insertion for lower level access. Many object oriented features are implemented but require further bug testing. 
