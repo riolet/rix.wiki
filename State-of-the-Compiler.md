@@ -23,9 +23,12 @@ n==m if
 ```
 would produce:
 ```
-Boolean_if_CodeBlock1(Boolean b, void (*)(Integer* n)) { ... }
-Boolean_if_CodeBlock2(Boolean b, void (*)(Integer* m)) { ... }
-Boolean_if_CodeBlock3(Boolean b, void (*)(Integer* n, Integer* m)) { ... }
+Boolean Boolean_if_CodeBlock1(Boolean b, void (*)(Integer* n)) { ... }
+void _CodeBlock1(Integer* n) { (*n)++; }
+Boolean Boolean_if_CodeBlock2(Boolean b, void (*)(Integer* m)) { ... }
+void _CodeBlock2(Integer* m) { (*m)++; }
+Boolean Boolean_if_CodeBlock3(Boolean b, void (*)(Integer* n, Integer* m)) { ... }
+void _CodeBlock3(Integer* n, Integer* m) { (*n)--; (*m)--; }
 ```
 This is not ideal.
 
