@@ -6,4 +6,8 @@ To compile the compiler you will need:
 * GCC
 
 From there you can either run the make.sh using the
-`./make.sh` command.
+`./make.sh` command or run all the parts individually.
+1. bison -d ritchie.y
+2. flex ritchie.l
+3. gcc preproc.c ObjectTree.c ritchie.tab.c lex.yy.c ritc.c errors.c -lfl -o ritc
+4. ./ritc -t <your_file.rit>
