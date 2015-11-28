@@ -55,6 +55,7 @@ It is recognized that this is a problem, however it was decided to focus on func
 * Boolean negation operator (!)
 * Bitwise operators (^ & | << >>)
 * Math operator precedence
+* Implement abstract functions (ha!)
 * allow importing C functions
 * implement the Ritchie Standard Library in Ritchie itself
 
