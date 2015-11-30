@@ -59,7 +59,7 @@ It is recognized that this is a problem, however it was decided to focus on func
 * Bitwise operators (^ & | << >>)
 * Math operator precedence
 * Implement abstract functions (ha!)
-* allow importing C functions
+* allow importing C header files (and allow declaring external variables in Ritchie)
 * implement the Ritchie Standard Library in Ritchie itself
 
 
