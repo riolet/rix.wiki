@@ -1,3 +1,4 @@
+```
 program : statements | EOF
 
 statements : simple_statement | block_statement
@@ -35,8 +36,4 @@ identifier: alphabetic alphanumeric*
 alphanumeric : alphabetic | numeral
 
 symbol:  times, slash, plus, minus, assign, equal, neq, lss, leq, gtr, geq,  endsym, comma, varsym, plusassign,minusassign,timesassign,slashassign, exponent,notsym, type, retsym, bitwisexor,compare
-
-
-
- 
-
+```
