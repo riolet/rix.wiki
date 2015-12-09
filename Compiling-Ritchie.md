@@ -1,9 +1,9 @@
 # Compiling The Compiler
 To compile the compiler you will need:
 * Linux
-* Flex
-* Bison
-* GCC
+* Flex  (version 2.5.35 used for development)
+* Bison (version 3.0.2 used for development)
+* GCC   (version 4.8.4 used for development)
 
 You can build the ritchie compiler `ritc` with the following commands:
 `make clean; make`
